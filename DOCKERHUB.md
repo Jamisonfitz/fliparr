@@ -79,7 +79,7 @@ install. Leave the `SEERR_*` vars off if you only want Radarr movies; leave the
 | `RADARR_URL` | Radarr's address, e.g. `http://192.168.0.10:7878` |
 | `RADARR_API_KEY` | Radarr → Settings → General → API Key |
 | `SEERR_URL` | Overseerr/Jellyseerr address, e.g. `http://192.168.0.10:5055` — required for TV, optional for movies |
-| `SEERR_API_KEY` | Seerr → Settings → General → API Key |
+| `SEERR_API_KEY` | Seerr → Settings → General → API Key (or the `apiKey` in Seerr's `settings.json` if your build doesn't show it there) |
 | `DATA_DIR` | Where the connection, settings, and history are stored. `/config` in Docker. |
 
 **Requires** a Radarr v3 instance (tested against 6.3.0) and/or an Overseerr /
